@@ -3,8 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Balamurugan S</title>
-    <link rel="icon" type="image/png" href="images\favicon.png">
+    <title>Balamurugan S | EEE Student & Powertrain Engineer</title>
+    <meta name="description" content="Electrical engineering student at SASTRA building EV powertrains, embedded systems and AI-driven projects. EFWDC 2025 winner with SASTRA Racing Team.">
+    <meta name="author" content="Balamurugan S">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="canonical" href="https://imbala.in/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Balamurugan S">
+    <meta property="og:title" content="Balamurugan S | EEE Student & Powertrain Engineer">
+    <meta property="og:description" content="Electrical engineering student at SASTRA building EV powertrains, embedded systems and AI-driven projects. EFWDC 2025 winner with SASTRA Racing Team.">
+    <meta property="og:url" content="https://imbala.in/">
+    <meta property="og:image" content="https://imbala.in/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Balamurugan S | EEE Student & Powertrain Engineer">
+    <meta name="twitter:description" content="Electrical engineering student at SASTRA building EV powertrains, embedded systems and AI-driven projects. EFWDC 2025 winner with SASTRA Racing Team.">
+    <meta name="twitter:image" content="https://imbala.in/images/og-image.jpg">
+    <link rel="icon" type="image/png" href="images/favicon.png">
     
     <script src="https://cdn.tailwindcss.com"></script>
     
@@ -54,6 +72,11 @@
     scrollbar-width: none;  /* Firefox */
 }
     </style>
+    <style>
+        /* Hide the page scrollbar (scrolling still works) */
+        html { scrollbar-width: none; -ms-overflow-style: none; }
+        html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
+    </style>
 </head>
 
 <body class="bg-bgDark text-white overflow-x-hidden selection:bg-accent selection:text-white">
@@ -68,7 +91,7 @@
             <!--<li><a href="#blog" class="hover:text-white transition-colors">Blog</a></li>--> 
             <li><a href="#readings" class="hover:text-white transition-colors">Readings</a></li>
             
-            <li><a href="mailto:contactme@imbala.me" class="text-accent">Contact</a></li>
+            <li><a href="mailto:contact@imbala.in" class="text-accent">Contact</a></li>
         </ul>
     </nav>
 
@@ -113,7 +136,7 @@
                 <span class="mt-1">Work</span>
             </a>
 
-            <button id="mobile-menu-btn" class="flex flex-col items-center text-accent hover:text-white transition-colors">
+            <button id="mobile-menu-btn" aria-label="More menu" aria-expanded="false" class="flex flex-col items-center text-accent hover:text-white transition-colors">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
                 <span class="mt-1">More</span>
             </button>
@@ -131,7 +154,7 @@
             </h1>
         </div>
 
-        <div class="h-8 md:h-12 mb-6 md:mb-8 text-lg md:text-2xl font-mono font-bold flex justify-center gap-2 md:gap-3">
+        <div class="h-8 md:h-12 mb-6 md:mb-8 text-lg md:text-2xl font-mono font-bold flex justify-center gap-2 md:gap-3" style="contain: layout paint;">
             <span class="text-gray-500">I build</span>
             <span class="text-accent">
                 <span id="typewriter"></span><span class="cursor">&nbsp;</span>
@@ -169,7 +192,7 @@
             <div class="relative group w-full max-w-md mx-auto lg:max-w-none aspect-[4/5] lg:aspect-square">
                 <div class="absolute inset-0 border-2 border-white/10 rounded-2xl translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2 hidden md:block"></div>
                 <div class="relative w-full h-full rounded-2xl overflow-hidden bg-neutral-800">
-                    <img src="images/me.jpg" alt="Balamurugan S." class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 ease-out">
+                    <img loading="lazy" decoding="async" src="images/me.webp" alt="Balamurugan S." class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 ease-out">
                     <div class="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-20 transition-opacity"></div>
                 </div>
             </div>
@@ -221,7 +244,7 @@
 
            <a href="project-car.html" class="group relative lg:col-span-2 rounded-3xl overflow-hidden bg-neutral-900 border border-white/10 hover:border-accent/50 transition-all duration-500 block">
                <div class="absolute inset-0">
-                   <img src="images\projects\efwdc_25\thumb.jpg" alt="EFWDC Car" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 group-hover:scale-105 transition-all duration-700">
+                   <img loading="lazy" decoding="async" src="images/projects/efwdc_25/thumb.webp" alt="EFWDC Car" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 group-hover:scale-105 transition-all duration-700">
                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
                </div>
                
@@ -245,7 +268,7 @@
 
           <a href="project-dispatcher.html" class="group relative rounded-3xl overflow-hidden bg-neutral-900 border border-white/10 hover:border-accent/50 transition-all duration-500 p-8 flex flex-col justify-between">
                 <div class="absolute inset-0">
-                     <img src="images/projects/ai_dispatcher/thumb.png" alt="AI Dispatcher" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
+                     <img loading="lazy" decoding="async" src="images/projects/ai_dispatcher/thumb.webp" alt="AI Dispatcher" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
                      <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black"></div>
                 </div>
                 
@@ -264,7 +287,7 @@
 
            <a href="project-pothole.html" class="group relative rounded-3xl overflow-hidden bg-neutral-900 border border-white/10 hover:border-accent/50 transition-all duration-500 p-8 flex flex-col justify-between">
                <div class="absolute inset-0">
-                    <img src="images/projects/pothole_mapping/thumb.jpg" alt="Pothole Mapping" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
+                    <img loading="lazy" decoding="async" src="images/projects/pothole_mapping/thumb.webp" alt="Pothole Mapping" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
                     <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black"></div>
                </div>
                <div class="relative z-10">
@@ -279,7 +302,7 @@
 
            <a href="project-emotion.html" class="group relative rounded-3xl overflow-hidden bg-neutral-900 border border-white/10 hover:border-accent/50 transition-all duration-500 p-8 flex flex-col justify-between">
                <div class="absolute inset-0">
-                    <img src="images\projects\emotion_detection\thumb.jpg" alt="Emotion Detection" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
+                    <img loading="lazy" decoding="async" src="images/projects/emotion_detection/thumb.webp" alt="Emotion Detection" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
                     <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black"></div>
                </div>
                <div class="relative z-10">
@@ -294,7 +317,7 @@
 
            <a href="project-car-2024.html" class="group relative md:col-span-2 lg:col-span-1 rounded-3xl overflow-hidden bg-neutral-900 border border-white/10 hover:border-accent/50 transition-all duration-500 p-8 flex flex-col justify-between">
                 <div class="absolute inset-0">
-                     <img src="images\projects\efwdc_24\thumb.jpg" alt="EFWDC 2024 Car" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
+                     <img loading="lazy" decoding="async" src="images/projects/efwdc_24/thumb.webp" alt="EFWDC 2024 Car" class="w-full h-full object-cover opacity-30 group-hover:opacity-20 transition-all duration-700">
                      <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black"></div>
                 </div>
                 
@@ -344,8 +367,35 @@
 
             <div class="absolute left-0 top-[6px] bottom-2 w-px border-l border-dashed border-white/20"></div>
 
-            <div id="timeline-line" class="absolute left-[-0.5px] top-[6px] w-[2px] bg-accent h-0 transition-all duration-100 ease-out shadow-[0_0_15px_rgba(59,130,246,0.6)]">
+            <div id="timeline-line" class="absolute left-[-0.5px] top-[6px] w-[2px] bg-accent h-0 shadow-[0_0_15px_rgba(59,130,246,0.6)]">
                 <div class="absolute -bottom-1 -left-[3px] h-2 w-2 rounded-full bg-accent shadow-[0_0_10px_2px_rgba(59,130,246,0.8)]"></div>
+            </div>
+
+            <div class="relative pl-12 group timeline-item">
+                <div class="absolute -left-[6px] top-1 h-3 w-3 rounded-full bg-neutral-900 border-2 border-dashed border-accent z-10"></div>
+
+                <div class="flex flex-col sm:flex-row gap-4 mb-4">
+                    <div class="flex-shrink-0">
+                        <img loading="lazy" decoding="async" src="images/logos/delta.svg" alt="Delta Electronics Logo" class="w-12 h-12 rounded-lg bg-white/5 p-1 border border-white/10 object-contain">
+                    </div>
+
+                    <div class="flex-grow">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-1">
+                            <h3 class="text-2xl font-bold text-white group-hover:text-accent transition-colors">Graduate Engineer Trainee</h3>
+
+                            <div class="flex items-center gap-2 mt-1 sm:mt-0">
+                                <span class="text-xs font-mono text-accent uppercase tracking-wider">Upcoming</span>
+                            </div>
+                        </div>
+
+                        <h4 class="text-lg text-gray-400 font-medium">Delta Electronics</h4>
+                        <div class="font-mono text-sm text-gray-500 mt-1">JAN 2027 — FIRST 6 MONTHS</div>
+                    </div>
+                </div>
+
+                <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                    Joining as a Graduate Engineer Trainee for the first six months, with the permanent role to be finalised.
+                </p>
             </div>
 
             <div class="relative pl-12 group timeline-item">
@@ -353,7 +403,7 @@
 
                 <div class="flex flex-col sm:flex-row gap-4 mb-4">
                     <div class="flex-shrink-0">
-                        <img src="images/logos/srt.png" alt="SRT Logo" class="w-12 h-12 rounded-lg bg-white/5 p-1 border border-white/10 object-contain">
+                        <img loading="lazy" decoding="async" src="images/logos/srt.png" alt="SRT Logo" class="w-12 h-12 rounded-lg bg-white/5 p-1 border border-white/10 object-contain">
                     </div>
 
                     <div class="flex-grow">
@@ -398,7 +448,7 @@
 
                 <div class="flex flex-col sm:flex-row gap-4 mb-4">
                     <div class="flex-shrink-0">
-                        <img src="images/logos/nit.png" alt="NIT Trichy Logo" class="w-12 h-12 rounded-lg bg-white/5 p-1 border border-white/10 object-contain">
+                        <img loading="lazy" decoding="async" src="images/logos/nit.png" alt="NIT Trichy Logo" class="w-12 h-12 rounded-lg bg-white/5 p-1 border border-white/10 object-contain">
                     </div>
 
                     <div class="flex-grow">
@@ -432,7 +482,7 @@
 
                 <div class="flex flex-col sm:flex-row gap-4 mb-4">
                     <div class="flex-shrink-0">
-                         <img src="images/logos/owasp.png" alt="OWASP Logo" class="w-12 h-12 rounded-lg bg-white/5 p-1 border border-white/10 object-contain">
+                         <img loading="lazy" decoding="async" src="images/logos/owasp.png" alt="OWASP Logo" class="w-12 h-12 rounded-lg bg-white/5 p-1 border border-white/10 object-contain">
                     </div>
 
                     <div class="flex-grow">
@@ -666,7 +716,7 @@
                         <svg class="h-6 w-6 text-gray-400 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.451 2.535c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd"></path></svg>
                     </a>
 
-                    <a href="mailto:gksbalamurugan@gmail.com" class="group p-2 rounded-full hover:bg-white/10 transition-all">
+                    <a href="mailto:contact@imbala.in" class="group p-2 rounded-full hover:bg-white/10 transition-all">
                         <span class="sr-only">Email</span>
                         <svg class="h-6 w-6 text-gray-400 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                     </a>
@@ -837,67 +887,83 @@
         }
     </script>
     <script>
-        document.addEventListener("scroll", function() {
+        // --- TIMELINE PROGRESS LINE (rAF-throttled, passive) ---
+        (function () {
             const section = document.getElementById("work");
             const line = document.getElementById("timeline-line");
             if (!section || !line) return;
-            const rect = section.getBoundingClientRect();
-            const windowHeight = window.innerHeight;
-            const startPoint = windowHeight * 0.8;
-            const scrolled = startPoint - rect.top;
-            const totalDistance = rect.height;
-            let percentage = (scrolled / totalDistance) * 100;
-            percentage = Math.max(0, Math.min(100, percentage));
-            line.style.height = percentage + "%";
-        });
+            let ticking = false;
+
+            function update() {
+                ticking = false;
+                const rect = section.getBoundingClientRect();
+                const pct = ((window.innerHeight * 0.8 - rect.top) / rect.height) * 100;
+                line.style.height = Math.max(0, Math.min(100, pct)) + "%";
+            }
+            function onScroll() {
+                if (!ticking) { ticking = true; requestAnimationFrame(update); }
+            }
+            window.addEventListener("scroll", onScroll, { passive: true });
+            window.addEventListener("resize", onScroll, { passive: true });
+            update();
+        })();
     </script>
     <script>
-        // TYPEWRITER SCRIPT (UNCHANGED)
-        const phrases = [
-            "AI, hardware & mobility", 
-            "Scalable IoT Solutions",
-            "EV Powertrain Systems",
-            "AI-Based Applications",
-            "Intelligent Systems"
-        ];
-        
-        const el = document.getElementById('typewriter');
-        let sleepTime = 100;
-        let curPhraseIndex = 0;
-        
-        const writeLoop = async () => {
-            while (true) {
-                let curWord = phrases[curPhraseIndex];
-                for (let i = 0; i < curWord.length; i++) {
-                    el.innerText = curWord.substring(0, i + 1);
-                    await new Promise(r => setTimeout(r, sleepTime));
-                }
-                await new Promise(r => setTimeout(r, 2000));
-                for (let i = curWord.length; i > 0; i--) {
-                    el.innerText = curWord.substring(0, i - 1);
-                    await new Promise(r => setTimeout(r, sleepTime / 2));
-                }
-                await new Promise(r => setTimeout(r, 500));
-                curPhraseIndex++;
-                if (curPhraseIndex === phrases.length) curPhraseIndex = 0;
-            }
-        };
-        writeLoop();
+        // --- TYPEWRITER (lightweight: pauses when off-screen or tab hidden) ---
+        (function () {
+            const phrases = [
+                "AI, hardware & mobility",
+                "Scalable IoT Solutions",
+                "EV Powertrain Systems",
+                "AI-Based Applications",
+                "Intelligent Systems"
+            ];
+            const el = document.getElementById("typewriter");
+            if (!el) return;
+            const node = document.createTextNode("");
+            el.appendChild(node);
 
-        // MOBILE MENU TOGGLE SCRIPT (NEW)
-        const menuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+            const TYPE_MS = 90, DELETE_MS = 45, HOLD_MS = 1800, GAP_MS = 400;
+            let phrase = 0, chars = 0, deleting = false, timer = null;
+            let inView = true;
 
-        // Close menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
-                mobileMenu.classList.add('hidden');
+            function tick() {
+                const word = phrases[phrase];
+                chars += deleting ? -1 : 1;
+                node.data = word.slice(0, chars);
+
+                let delay = deleting ? DELETE_MS : TYPE_MS;
+                if (!deleting && chars === word.length) { deleting = true; delay = HOLD_MS; }
+                else if (deleting && chars === 0) { deleting = false; phrase = (phrase + 1) % phrases.length; delay = GAP_MS; }
+                timer = setTimeout(tick, delay);
             }
-        });
+            function start() { if (timer === null && inView && !document.hidden) timer = setTimeout(tick, TYPE_MS); }
+            function stop() { clearTimeout(timer); timer = null; }
+
+            document.addEventListener("visibilitychange", () => (document.hidden ? stop() : start()));
+            if ("IntersectionObserver" in window) {
+                new IntersectionObserver(([e]) => { inView = e.isIntersecting; inView ? start() : stop(); }).observe(el);
+            }
+            start();
+        })();
+    </script>
+    <script>
+        // --- MOBILE MENU ---
+        (function () {
+            const menuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (!menuBtn || !mobileMenu) return;
+
+            function setOpen(open) {
+                mobileMenu.classList.toggle("hidden", !open);
+                menuBtn.setAttribute("aria-expanded", String(open));
+            }
+            menuBtn.addEventListener("click", () => setOpen(mobileMenu.classList.contains("hidden")));
+            document.addEventListener("click", (e) => {
+                if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) setOpen(false);
+            });
+            mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setOpen(false)));
+        })();
     </script>
 </body>
 </html>
